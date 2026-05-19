@@ -1,0 +1,2 @@
+# SIGED-certificado-primaria-autenticacion-BATG820329HOCLLR04
+BATG820329HOCLLR04
